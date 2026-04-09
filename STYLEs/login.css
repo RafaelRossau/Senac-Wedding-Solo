@@ -1,0 +1,19 @@
+.justify-center{
+    display:flex;
+    justify-self: center;
+}
+#info{
+    padding-top: 20px;
+}
+.padding-top{
+    padding-top: 10px;
+}
+#demo_credentials{
+    background-color: lightgrey;
+}
+.margin-top{
+    margin-top: 10px;
+}
+#main{
+    margin-top: 50px;
+}
